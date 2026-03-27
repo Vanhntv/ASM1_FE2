@@ -1,0 +1,19 @@
+{
+  "books": [
+    {
+      "title": "Trước Bình Minh",
+      "quantity": 22,
+      "coverImage": "https://fastly.picsum.photos/id/685/200/300.jpg?hmac=0R7Bu0AY8CbakSrvbQHtFb_swiFQbJqQe7bKpbV6viA",
+      "genre": "Tiểu thuyết",
+      "id": 1
+    },
+    {
+      "title": "Trên Đường Băng",
+      "quantity": 11,
+      "coverImage": "https://fastly.picsum.photos/id/685/200/300.jpg?hmac=0R7Bu0AY8CbakSrvbQHtFb_swiFQbJqQe7bKpbV6viA",
+      "genre": "Tiểu thuyết",
+      "id": 2
+    }
+  ],
+  "users": []
+}
